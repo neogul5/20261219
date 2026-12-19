@@ -244,7 +244,7 @@ function load(html){
 </script>
 <script>
 /* ── 답변: 주소가 있으면 구글 시트에 모아 함께 보고, 없으면 이 기기에만 저장한다 ── */
-const STORE_URL="";
+const STORE_URL="https://script.google.com/macros/s/AKfycbz3L3u3iwdscuI0Zi3qHTbqhoVflDNdFRcPsffHTvKdzDURdvGRc18f6aA_53-9oPDU_Q/exec";
 const forms=[...document.querySelectorAll('.wr')],KEY='ai-annae-qna';
 $('#where').textContent=STORE_URL?'답변은 이 링크를 받은 누구나 볼 수 있어요. 이름과 학생 정보는 적지 마세요.':'답변은 지금 쓰는 기기에만 저장돼요. 이름과 학생 정보는 적지 마세요.';
 const newId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,10);
